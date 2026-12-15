@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" width="960" height="384"
+     font-family="'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Inter', -apple-system, sans-serif">
+  <defs>
+    <filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <style>
+      .lane-t { font-size: 14px; font-weight: 700; }
+      .box { fill: #ffffff; stroke: #555; stroke-width: 1.5; }
+      .box-t { font-size: 13px; font-weight: 600; fill: #1a1a2e; text-anchor: middle; }
+      .box-s { font-size: 11px; fill: #555; text-anchor: middle; }
+      .edge { stroke: #555; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .edge-t { font-size: 11px; fill: #555; }
+    </style>
+  </defs>
+
+  <rect width="960" height="384" fill="#f8fafc" rx="12"/>
+
+  <!-- lanes -->
+  <rect x="20" y="20" width="920" height="90" rx="10" fill="#e8f4f8" stroke="#2980b9" stroke-width="2"/>
+  <text x="40" y="61" class="lane-t" fill="#2980b9">작성자</text>
+  <text x="40" y="79" class="edge-t">사람 · 에이전트</text>
+
+  <rect x="20" y="130" width="920" height="90" rx="10" fill="#f4e8f8" stroke="#8e44ad" stroke-width="2"/>
+  <text x="40" y="180" class="lane-t" fill="#8e44ad">Atlantis</text>
+
+  <rect x="20" y="240" width="920" height="90" rx="10" fill="#fff3e0" stroke="#e67e22" stroke-width="2"/>
+  <text x="40" y="290" class="lane-t" fill="#e67e22">고든</text>
+
+  <!-- 작성자: PR 열기 -->
+  <rect x="138" y="40" width="124" height="50" rx="6" class="box" filter="url(#s)"/>
+  <text x="200" y="61" class="box-t">PR 열기</text>
+  <text x="200" y="78" class="box-s">gordon 라벨</text>
+
+  <!-- Atlantis: plan -->
+  <rect x="288" y="150" width="124" height="50" rx="6" class="box" filter="url(#s)"/>
+  <text x="350" y="171" class="box-t">자동 plan</text>
+  <text x="350" y="188" class="box-s">결과를 코멘트로</text>
+
+  <!-- 고든: 리뷰 -->
+  <rect x="438" y="260" width="124" height="50" rx="6" class="box" filter="url(#s)"/>
+  <text x="500" y="281" class="box-t">리뷰</text>
+  <text x="500" y="298" class="box-s">plan · diff · 보류 6개</text>
+
+  <!-- 고든: 승인 -->
+  <rect x="588" y="260" width="124" height="50" rx="6" fill="#e9f7ef" stroke="#27ae60" stroke-width="1.8" filter="url(#s)"/>
+  <text x="650" y="281" class="box-t">승인</text>
+  <text x="650" y="298" class="box-s">apply 안내 포함</text>
+
+  <!-- 작성자: apply 코멘트 -->
+  <rect x="588" y="40" width="124" height="50" rx="6" class="box" filter="url(#s)"/>
+  <text x="650" y="61" class="box-t">plan 확인</text>
+  <text x="650" y="78" class="box-s">atlantis apply 코멘트</text>
+
+  <!-- Atlantis: apply -->
+  <rect x="738" y="150" width="124" height="50" rx="6" class="box" filter="url(#s)"/>
+  <text x="800" y="171" class="box-t">apply</text>
+  <text x="800" y="188" class="box-s">승인 1건 확인 후 실행</text>
+
+  <!-- 작성자: 머지 -->
+  <rect x="738" y="40" width="124" height="50" rx="6" class="box" filter="url(#s)"/>
+  <text x="800" y="70" class="box-t">머지</text>
+
+  <!-- edges -->
+  <path d="M262,65 L350,65 L350,148" class="edge"/>
+  <path d="M412,175 L500,175 L500,258" class="edge"/>
+  <path d="M562,285 L586,285" class="edge"/>
+  <path d="M650,260 L650,92" class="edge"/>
+  <path d="M712,65 L725,65 L725,175 L736,175" class="edge"/>
+  <path d="M800,150 L800,92" class="edge"/>
+
+  <!-- 보류 루프 -->
+  <path d="M500,310 L500,354 L126,354 L126,65 L136,65" stroke="#c0392b" stroke-width="1.8" fill="none" stroke-dasharray="6 4" marker-end="url(#arrow-r)"/>
+  <text x="200" y="372" class="edge-t" fill="#c0392b">보류 — 번호와 근거를 남기면 작성자가 고쳐서 다시 push하고, 새 plan에 다시 리뷰</text>
+</svg>

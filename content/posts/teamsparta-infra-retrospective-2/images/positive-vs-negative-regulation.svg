@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420"
+     font-family="'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Inter', -apple-system, sans-serif">
+  <defs>
+    <filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.10"/></filter>
+    <style>
+      .h { font-size: 15px; font-weight: 700; text-anchor: middle; }
+      .k { font-size: 13px; font-weight: 700; fill: #334155; }
+      .v { font-size: 13px; fill: #1a1a2e; text-anchor: middle; }
+      .vs { font-size: 12px; fill: #555; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="900" height="420" fill="#f8fafc" rx="12"/>
+
+  <!-- columns -->
+  <rect x="200" y="20" width="330" height="380" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2" filter="url(#s)"/>
+  <rect x="550" y="20" width="330" height="380" rx="10" fill="#e9f7ef" stroke="#27ae60" stroke-width="2" filter="url(#s)"/>
+
+  <text x="365" y="52" class="h" fill="#c0392b">포지티브 규제</text>
+  <text x="365" y="70" class="vs">허용된 것만 된다</text>
+  <text x="715" y="52" class="h" fill="#27ae60">네거티브 규제</text>
+  <text x="715" y="70" class="vs">금지된 것만 안 된다</text>
+
+  <!-- row separators -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="30" x2="870" y1="86" y2="86"/>
+    <line x1="30" x2="870" y1="138" y2="138"/>
+    <line x1="30" x2="870" y1="190" y2="190"/>
+    <line x1="30" x2="870" y1="242" y2="242"/>
+    <line x1="30" x2="870" y1="294" y2="294"/>
+    <line x1="30" x2="870" y1="346" y2="346"/>
+  </g>
+
+  <!-- row 1 -->
+  <text x="40" y="117" class="k">기본값</text>
+  <text x="365" y="117" class="v">금지</text>
+  <text x="715" y="117" class="v">허용</text>
+
+  <!-- row 2 -->
+  <text x="40" y="169" class="k">관리하는 목록</text>
+  <text x="365" y="169" class="v">허용 목록</text>
+  <text x="715" y="169" class="v">금지 목록</text>
+
+  <!-- row 3 -->
+  <text x="40" y="221" class="k">처음 보는 요청</text>
+  <text x="365" y="221" class="v">누군가 허용할 때까지 막힘</text>
+  <text x="715" y="221" class="v">금지 목록에 없으면 바로 진행</text>
+
+  <!-- row 4 -->
+  <text x="40" y="273" class="k">장점</text>
+  <text x="365" y="273" class="v">예상하지 못한 위험까지 막을 수 있음</text>
+  <text x="715" y="273" class="v">빠르고, 승인자가 병목이 되지 않음</text>
+
+  <!-- row 5 -->
+  <text x="40" y="330" class="k">단점</text>
+  <text x="365" y="317" class="v">요청이 늘수록</text>
+  <text x="365" y="335" class="v">승인자가 병목이 됨</text>
+  <text x="715" y="317" class="v">목록에 없는 위험은 통과하므로</text>
+  <text x="715" y="335" class="v">목록을 계속 다듬어야 함</text>
+
+  <!-- row 6 -->
+  <text x="40" y="382" class="k">테라폼 리뷰에서는</text>
+  <text x="365" y="369" class="v">경로별로 담당자가 승인하던</text>
+  <text x="365" y="387" class="v">이전 CODEOWNERS 방식</text>
+  <text x="715" y="369" class="v">보류 사유 여섯 가지만</text>
+  <text x="715" y="387" class="v">막는 고든</text>
+</svg>
