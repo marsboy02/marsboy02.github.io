@@ -12,8 +12,8 @@ As a software engineer, I strive to carry the same mindset. I dream of programmi
 ## Second jobs
 
 **Pro gamer**
-- Master tier mid laner in League of Legends
-- Diamond tier in Overwatch across tank, damage, and support
+- Master tier Overwatch player
+- Master tier League of Legends player
 
 **Photographer**
 - Street photographer {{< instagram "marsboy_photo" >}}
