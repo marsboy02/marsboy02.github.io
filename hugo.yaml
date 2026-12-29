@@ -42,6 +42,9 @@ languages:
 
 markup:
   goldmark:
+    extensions:
+      # "14~20개, 663~899개" 같은 숫자 범위가 취소선으로 렌더링되는 것을 막는다
+      strikethrough: false
     renderer:
       unsafe: true
   highlight:
