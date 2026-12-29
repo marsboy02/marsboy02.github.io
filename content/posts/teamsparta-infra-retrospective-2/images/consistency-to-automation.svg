@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220"
+     font-family="'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Inter', -apple-system, sans-serif">
+  <defs>
+    <filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <style>
+      .t { font-size: 15px; font-weight: 700; text-anchor: middle; }
+      .d { font-size: 12px; fill: #555; text-anchor: middle; }
+      .chip { font-size: 12px; font-weight: 600; fill: #1a1a2e; text-anchor: middle; }
+      .edge { stroke: #555; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="860" height="220" fill="#f8fafc" rx="12"/>
+
+  <!-- 1. 흩어진 상태 -->
+  <rect x="20" y="24" width="178" height="172" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+  <text x="109" y="52" class="t" fill="#c0392b">흩어진 인프라</text>
+  <g fill="#ffffff" stroke="#c0392b" stroke-width="1.6">
+    <rect x="46" y="74" width="30" height="22" rx="4" transform="rotate(-14 61 85)"/>
+    <circle cx="112" cy="84" r="13"/>
+    <rect x="144" y="72" width="22" height="34" rx="4" transform="rotate(18 155 89)"/>
+    <path d="M58,136 L74,110 L90,136 z"/>
+    <rect x="104" y="112" width="42" height="18" rx="4" transform="rotate(9 125 121)"/>
+  </g>
+  <text x="109" y="162" class="d">콘솔에서 만든,</text>
+  <text x="109" y="180" class="d">모양이 제각각인 리소스</text>
+
+  <path d="M200,110 L232,110" class="edge"/>
+
+  <!-- 2. 일관성 + 코드 -->
+  <rect x="234" y="24" width="178" height="172" rx="10" fill="#e8f4f8" stroke="#2980b9" stroke-width="2"/>
+  <text x="323" y="52" class="t" fill="#2471a3">일관성 + 코드</text>
+  <g fill="#ffffff" stroke="#2980b9" stroke-width="1.6">
+    <rect x="263" y="74" width="34" height="26" rx="4"/><rect x="306" y="74" width="34" height="26" rx="4"/><rect x="349" y="74" width="34" height="26" rx="4"/>
+    <rect x="263" y="108" width="34" height="26" rx="4"/><rect x="306" y="108" width="34" height="26" rx="4"/><rect x="349" y="108" width="34" height="26" rx="4"/>
+  </g>
+  <text x="323" y="162" class="d">테라폼으로 옮긴,</text>
+  <text x="323" y="180" class="d">같은 모양의 leaf</text>
+
+  <path d="M414,110 L446,110" class="edge"/>
+
+  <!-- 3. 컨텍스트 -->
+  <rect x="448" y="24" width="178" height="172" rx="10" fill="#f4e8f8" stroke="#8e44ad" stroke-width="2"/>
+  <text x="537" y="52" class="t" fill="#8e44ad">컨텍스트</text>
+  <rect x="472" y="74" width="130" height="26" rx="6" fill="#ffffff" stroke="#8e44ad" stroke-width="1.4"/>
+  <text x="537" y="91" class="chip">참고할 형제 leaf</text>
+  <rect x="472" y="108" width="130" height="26" rx="6" fill="#ffffff" stroke="#8e44ad" stroke-width="1.4"/>
+  <text x="537" y="125" class="chip">문서화된 규칙</text>
+  <text x="537" y="162" class="d">누구든 읽고</text>
+  <text x="537" y="180" class="d">같은 방식으로 따라 한다</text>
+
+  <path d="M628,110 L660,110" class="edge"/>
+
+  <!-- 4. 자동화 -->
+  <rect x="662" y="24" width="178" height="172" rx="10" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+  <text x="751" y="52" class="t" fill="#1e8449">자동화</text>
+  <rect x="682" y="82" width="62" height="42" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="1.6" filter="url(#s)"/>
+  <text x="713" y="108" class="chip">사람</text>
+  <rect x="756" y="82" width="66" height="42" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="1.6" filter="url(#s)"/>
+  <text x="789" y="108" class="chip">에이전트</text>
+  <text x="751" y="162" class="d">환경 변수 주입,</text>
+  <text x="751" y="180" class="d">PR 리뷰, 얼럿</text>
+</svg>
