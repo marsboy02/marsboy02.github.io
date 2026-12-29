@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" width="860" height="404"
+     font-family="'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Inter', -apple-system, sans-serif">
+  <defs>
+    <filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrow-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/>
+    </marker>
+    <marker id="arrow-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/>
+    </marker>
+    <style>
+      .lane-t { font-size: 15px; font-weight: 700; }
+      .box { fill: #ffffff; stroke: #555; stroke-width: 1.5; }
+      .box-t { font-size: 13px; font-weight: 600; fill: #1a1a2e; text-anchor: middle; }
+      .box-s { font-size: 11px; fill: #555; text-anchor: middle; }
+      .cont { fill: #ffffff; fill-opacity: 0.6; stroke: #64748b; stroke-width: 1.5; stroke-dasharray: 6 4; }
+      .cont-t { font-size: 11px; font-weight: 600; fill: #475569; }
+      .edge { stroke: #555; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .pull { stroke: #e67e22; stroke-width: 2.6; fill: none; marker-end: url(#arrow-o); }
+      .push { stroke: #2980b9; stroke-width: 2.6; fill: none; marker-end: url(#arrow-b); }
+      .edge-t { font-size: 12px; font-weight: 600; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="860" height="404" fill="#f8fafc" rx="12"/>
+
+  <!-- ===== 이전: pull ===== -->
+  <rect x="20" y="20" width="820" height="158" rx="10" fill="#fff3e0" stroke="#e67e22" stroke-width="2"/>
+  <text x="40" y="47" class="lane-t" fill="#c2620f">이전 — 앱이 가져온다 (pull)</text>
+
+  <rect x="40" y="82" width="190" height="56" rx="6" class="box" filter="url(#s)"/>
+  <text x="135" y="106" class="box-t">SSM 파라미터 스토어</text>
+  <text x="135" y="124" class="box-s">서비스·환경별 설정 덩어리</text>
+
+  <rect x="500" y="50" width="320" height="110" rx="8" class="cont"/>
+  <text x="514" y="69" class="cont-t">컨테이너</text>
+  <rect x="520" y="82" width="280" height="56" rx="6" class="box" filter="url(#s)"/>
+  <text x="660" y="106" class="box-t">애플리케이션</text>
+  <text x="660" y="124" class="box-s">레포마다 다른 로더로 직접 읽기</text>
+
+  <path d="M520,110 L233,110" class="pull"/>
+  <text x="365" y="99" class="edge-t" fill="#c2620f">부팅할 때 직접 조회</text>
+
+  <!-- ===== 지금: push ===== -->
+  <rect x="20" y="198" width="820" height="186" rx="10" fill="#e8f4f8" stroke="#2980b9" stroke-width="2"/>
+  <text x="40" y="225" class="lane-t" fill="#2471a3">지금 — 인프라가 넣어 준다 (push)</text>
+
+  <rect x="40" y="244" width="190" height="52" rx="6" class="box" filter="url(#s)"/>
+  <text x="135" y="266" class="box-t">작업 정의</text>
+  <text x="135" y="283" class="box-s">일반 설정</text>
+  <rect x="40" y="312" width="190" height="52" rx="6" class="box" filter="url(#s)"/>
+  <text x="135" y="334" class="box-t">SSM · Secrets Manager</text>
+  <text x="135" y="351" class="box-s">시크릿</text>
+
+  <rect x="300" y="276" width="100" height="56" rx="6" class="box" filter="url(#s)"/>
+  <text x="350" y="309" class="box-t">ECS</text>
+
+  <path d="M230,270 C268,270 262,294 298,294" class="edge"/>
+  <path d="M230,338 C268,338 262,314 298,314" class="edge"/>
+
+  <rect x="500" y="244" width="320" height="120" rx="8" class="cont"/>
+  <text x="514" y="263" class="cont-t">컨테이너</text>
+  <rect x="520" y="276" width="110" height="56" rx="6" fill="#d6eaf8" stroke="#2980b9" stroke-width="1.8" filter="url(#s)"/>
+  <text x="575" y="309" class="box-t">환경 변수</text>
+  <rect x="670" y="276" width="130" height="56" rx="6" class="box" filter="url(#s)"/>
+  <text x="735" y="300" class="box-t">애플리케이션</text>
+  <text x="735" y="318" class="box-s">환경 변수만 읽기</text>
+
+  <path d="M400,304 L517,304" class="push"/>
+  <text x="450" y="293" class="edge-t" fill="#2471a3">시작할 때 주입</text>
+  <path d="M630,304 L668,304" class="edge"/>
+</svg>
