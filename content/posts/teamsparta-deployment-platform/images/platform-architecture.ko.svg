@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="382" viewBox="0 0 920 382" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle" role="img" aria-labelledby="title">
+<title id="title">GitOps 저장소와 두 EKS 클러스터를 통한 앱 배포 구조</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#48617b"/></marker></defs>
+<rect width="920" height="382" fill="#fff" rx="14"/>
+<rect x="16" y="136" width="380" height="232" fill="#edf6ff" stroke="#23679c" rx="10"/>
+<text x="206" y="165" font-size="18" fill="#23679c" font-weight="650">관리 클러스터 · EKS</text>
+<rect x="524" y="136" width="380" height="232" fill="#ecf9f3" stroke="#197054" rx="10"/>
+<text x="714" y="165" font-size="18" fill="#197054" font-weight="650">앱 클러스터 · EKS</text>
+<rect x="714" y="14" width="190" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="809.0" y="42" font-size="16" fill="#172b42" font-weight="650">앱 저장소</text>
+<text x="809.0" y="66" font-size="14" fill="#46596b" font-weight="450">소스 코드 · Dockerfile</text>
+<rect x="454" y="14" width="200" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="554.0" y="42" font-size="16" fill="#172b42" font-weight="650">platform-builder</text>
+<text x="554.0" y="66" font-size="14" fill="#46596b" font-weight="450">GitHub Actions</text>
+<rect x="16" y="14" width="380" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="206.0" y="42" font-size="16" fill="#172b42" font-weight="650">GitOps 저장소</text>
+<text x="206.0" y="66" font-size="14" fill="#46596b" font-weight="450">앱 스펙 · Helm 차트</text>
+<rect x="34" y="184" width="162" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="115.0" y="212" font-size="16" fill="#172b42" font-weight="650">platform-portal</text>
+<text x="115.0" y="236" font-size="14" fill="#46596b" font-weight="450">앱 설정 기록</text>
+<rect x="216" y="184" width="162" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="297.0" y="212" font-size="16" fill="#172b42" font-weight="650">Argo CD</text>
+<text x="297.0" y="236" font-size="14" fill="#46596b" font-weight="450">배포 상태 동기화</text>
+<rect x="34" y="279" width="162" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="115.0" y="307" font-size="16" fill="#172b42" font-weight="650">db-provisioner</text>
+<text x="115.0" y="331" font-size="14" fill="#46596b" font-weight="450">DB · 역할 생성</text>
+<rect x="216" y="279" width="162" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="297.0" y="307" font-size="16" fill="#172b42" font-weight="650">Grafana · LGTM</text>
+<text x="297.0" y="331" font-size="14" fill="#46596b" font-weight="450">로그 · 지표 · 트레이스</text>
+<rect x="542" y="184" width="344" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="714.0" y="212" font-size="16" fill="#172b42" font-weight="650">앱별 네임스페이스</text>
+<text x="714.0" y="236" font-size="14" fill="#46596b" font-weight="450">Deployment · Service · Job</text>
+<rect x="542" y="279" width="344" height="70" fill="#fff" stroke="#b1c4d6" rx="10"/>
+<text x="714.0" y="307" font-size="16" fill="#172b42" font-weight="650">노드 구성</text>
+<text x="714.0" y="331" font-size="14" fill="#46596b" font-weight="450">시스템 노드 그룹 · Karpenter 앱 노드</text>
+<path d="M714 49H656" stroke="#48617b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M454 49H398" stroke="#48617b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M355 84V182" stroke="#48617b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M378 219H540" stroke="#48617b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="459" y="208" font-size="14" fill="#23679c" font-weight="650">리소스 반영</text>
+<text x="425" y="42" font-size="13" fill="#172b42" font-weight="650">태그</text>
+<text x="684" y="42" font-size="13" fill="#172b42" font-weight="650">코드</text>
+<path d="M65 184V86" stroke="#48617b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="92" y="117" font-size="13" fill="#172b42" font-weight="650">설정</text>
+</svg>
