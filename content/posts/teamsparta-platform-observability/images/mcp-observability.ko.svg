@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Claude Code에서 사내 앱의 로그와 메트릭을 조회하는 과정</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4B6075"/></marker></defs>
+<rect width="920" height="390" rx="14" fill="#f6f9fc"/>
+<rect x="234" y="18" width="423" height="354" rx="9" fill="#e7f0fc" stroke="none"/>
+<text x="445" y="52" fill="#175D96" font-weight="720" font-size="21" text-anchor="middle">배포 포털 · 관측 MCP</text>
+<rect x="15" y="99" width="184" height="110" rx="9" fill="#fff" stroke="#cbdbe8"/>
+<text x="107" y="134" fill="#172e46" font-weight="700" font-size="21" text-anchor="middle">Claude Code</text>
+<text x="107" y="165" fill="#4B6075" font-weight="500" font-size="16" text-anchor="middle">사용자가 관리하는</text>
+<text x="107" y="187" fill="#4B6075" font-weight="500" font-size="16" text-anchor="middle">앱의 상태 질문</text>
+<rect x="253" y="82" width="160" height="146" rx="9" fill="#fff" stroke="#bfd6f3"/>
+<text x="333" y="120" fill="#175D96" font-weight="700" font-size="20" text-anchor="middle">권한 확인</text>
+<text x="333" y="158" fill="#172e46" font-weight="550" font-size="17" text-anchor="middle">사용자 인증</text>
+<text x="333" y="185" fill="#172e46" font-weight="550" font-size="17" text-anchor="middle">앱 관리 권한</text>
+<rect x="462" y="82" width="175" height="146" rx="9" fill="#fff" stroke="#bfd6f3"/>
+<text x="549" y="120" fill="#175D96" font-weight="700" font-size="20" text-anchor="middle">도구 실행</text>
+<text x="549" y="158" fill="#172e46" font-weight="550" font-size="17" text-anchor="middle">앱별 조회 조건</text>
+<text x="549" y="185" fill="#172e46" font-weight="550" font-size="17" text-anchor="middle">로그 마스킹</text>
+<path d="M199 136H251" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M413 136H460" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M253 200H201" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M462 200H415" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="703" y="63" width="198" height="84" rx="9" fill="#fff" stroke="#bedad8"/>
+<g transform="translate(714 83) scale(1.75)">
+<rect opacity="0.1" width="24" height="24" rx="4" fill="#FF671D"/>
+<path d="M7.79351 20.7624L7.58427 19.3486L6.13092 19.5466L6.36278 20.9999L7.79351 20.7624Z" fill="#FF671D"/>
+<path d="M19.092 16.7357L18.8601 15.2993L12.5434 16.272L12.7527 17.7027L19.092 16.7357Z" fill="#FF671D"/>
+<path d="M10.5077 18.0543L11.9384 17.8394L11.7292 16.4087L10.2758 16.6406L10.5077 18.0543Z" fill="#FF671D"/>
+<path d="M10.0611 20.4176L9.82923 18.9812L8.3985 19.2131L8.60774 20.6494L10.0611 20.4176Z" fill="#FF671D"/>
+<path d="M5.79694 17.3185L6.01183 18.7493L7.44821 18.54L7.23332 17.0867L5.79694 17.3185Z" fill="#FF671D"/>
+<path d="M12.8704 18.5174L13.1022 19.9708L19.4359 18.9811L19.204 17.5674L12.8704 18.5174Z" fill="#FF671D"/>
+<path d="M10.8581 20.2993L12.2888 20.0901L12.057 18.6367L10.6432 18.8686L10.8581 20.2993Z" fill="#FF671D"/>
+<path d="M8.04694 16.9678L8.27879 18.4212L9.69256 18.1893L9.47767 16.7529L8.04694 16.9678Z" fill="#FF671D"/>
+<path d="M6.28279 16.4258L4.51841 4.91772L3.90201 5.03648L5.68335 16.5049L6.28279 16.4258Z" fill="#FF671D"/>
+<path d="M7.11461 16.2723L5.22017 3.94995L4.59811 4.06305L6.51518 16.3854L7.11461 16.2723Z" fill="#FF671D"/>
+<path d="M8.54996 16.0745L6.53676 3L5.9147 3.09613L7.91094 16.1537L8.54996 16.0745Z" fill="#FF671D"/>
+<path d="M9.36492 15.9388L7.52137 4.0293L6.92194 4.12543L8.76548 16.0406L9.36492 15.9388Z" fill="#FF671D"/>
+<path d="M10.7777 15.7292L9.14909 5.13159L8.54965 5.22773L10.1557 15.8253L10.7777 15.7292Z" fill="#FF671D"/>
+<path d="M11.6107 15.5935L9.90849 4.60571L9.30905 4.70185L11.0112 15.667L11.6107 15.5935Z" fill="#FF671D"/>
+</g>
+<text x="767" y="98" fill="#096C60" font-weight="700" font-size="20" text-anchor="start">Loki</text>
+<text x="767" y="122" fill="#4B6075" font-weight="500" font-size="16" text-anchor="start">앱 실행 로그</text>
+<path d="M637 105H701" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="703" y="166" width="198" height="84" rx="9" fill="#fff" stroke="#bedad8"/>
+<g transform="translate(714 186) scale(1.75)">
+<rect opacity="0.1" width="24" height="24" rx="4" fill="#FF671D"/>
+<path d="M5.2137 18.5537H7.80988L9.63077 15.0547L8.37094 12.6319L5.2137 18.5537ZM19.3321 12.535L17.9141 15.2638L19.5769 18.5129L21 15.7739L19.3372 12.535H19.3321ZM18.8986 11.6985L15.8688 5.8073L14.3743 8.44941L17.4806 14.4324L18.9037 11.6985H18.8986ZM14.1754 15.2995L15.8637 18.5486H18.7455L15.6137 12.5248L14.1754 15.2995ZM7.93229 11.8005L6.51942 9.06658L4.71379 12.5452L6.1012 15.2332L7.93229 11.8005ZM4.29046 13.3715L3 15.9218L4.41798 18.5027L5.67781 16.0646L4.29046 13.3664V13.3715ZM13.8897 9.2298L12.3851 11.8872L13.7419 14.4681L15.1853 11.6934L13.8897 9.2247V9.2298ZM8.223 5.7002L6.92749 8.23008L11.972 17.8957L13.3185 15.3097L10.7682 10.408L8.223 5.7002Z" fill="#FF671D"/>
+</g>
+<text x="767" y="201" fill="#096C60" font-weight="700" font-size="20" text-anchor="start">Mimir</text>
+<text x="767" y="225" fill="#4B6075" font-weight="500" font-size="16" text-anchor="start">자원 · 요청 지표</text>
+<path d="M637 208H701" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M549 228V265" fill="none" stroke="#4B6075" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="253" y="267" width="384" height="86" rx="9" fill="#fff" stroke="#bfd6f3"/>
+<text x="445" y="300" fill="#175D96" font-weight="700" font-size="19" text-anchor="middle">도구 호출 이력</text>
+<text x="445" y="330" fill="#4B6075" font-weight="500" font-size="17" text-anchor="middle">사용자 · 시각 · 앱 · 도구 · 성공 여부</text>
+</svg>

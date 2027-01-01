@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="559" viewBox="0 0 920 559" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" role="img" aria-labelledby="title">
+<title id="title">웹 컨테이너의 실행 상태, 준비 상태와 15초 구간별 503 응답 로그</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4B6075"/></marker></defs>
+<rect width="920" height="559" rx="14" fill="#f6f9fc"/>
+<g transform="translate(26 20) scale(1.3333333333333333)">
+<rect opacity="0.1" width="24" height="24" rx="4" fill="#FF671D"/>
+<path d="M5.2137 18.5537H7.80988L9.63077 15.0547L8.37094 12.6319L5.2137 18.5537ZM19.3321 12.535L17.9141 15.2638L19.5769 18.5129L21 15.7739L19.3372 12.535H19.3321ZM18.8986 11.6985L15.8688 5.8073L14.3743 8.44941L17.4806 14.4324L18.9037 11.6985H18.8986ZM14.1754 15.2995L15.8637 18.5486H18.7455L15.6137 12.5248L14.1754 15.2995ZM7.93229 11.8005L6.51942 9.06658L4.71379 12.5452L6.1012 15.2332L7.93229 11.8005ZM4.29046 13.3715L3 15.9218L4.41798 18.5027L5.67781 16.0646L4.29046 13.3664V13.3715ZM13.8897 9.2298L12.3851 11.8872L13.7419 14.4681L15.1853 11.6934L13.8897 9.2247V9.2298ZM8.223 5.7002L6.92749 8.23008L11.972 17.8957L13.3185 15.3097L10.7682 10.408L8.223 5.7002Z" fill="#FF671D"/>
+</g>
+<text x="69" y="43" fill="#172e46" font-weight="700" font-size="20" text-anchor="start">웹 컨테이너 수</text>
+<text x="880" y="43" fill="#4B6075" font-weight="500" font-size="16" text-anchor="end">12월 28일 · 한국 시간</text>
+<rect x="455" y="99" width="256" height="109" rx="0" fill="#fbe4d9" stroke="none"/>
+<path d="M103 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="103" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:54</text>
+<path d="M231 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="231" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:55</text>
+<path d="M359 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="359" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:56</text>
+<path d="M487 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="487" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:57</text>
+<path d="M615 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="615" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:58</text>
+<path d="M743 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="743" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:59</text>
+<path d="M871 99v109" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="871" y="233" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">17:00</text>
+<path d="M103 99H871" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="87" y="104" fill="#4B6075" font-weight="500" font-size="15" text-anchor="end">3개</text>
+<path d="M103 208H871" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="87" y="213" fill="#4B6075" font-weight="500" font-size="15" text-anchor="end">0개</text>
+<path d="M103 99.0H135V99.0H167V99.0H199V99.0H231V99.0H263V99.0H295V99.0H327V99.0H359V99.0H391V99.0H423V99.0H455V208.0H487V208.0H519V208.0H551V208.0H583V208.0H615V208.0H647V208.0H679V208.0H711V99.0H743V99.0H775V99.0H807V99.0H839V99.0H871V99.0" fill="none" stroke="#096C60" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M103 99.0H135V99.0H167V99.0H199V99.0H231V99.0H263V99.0H295V99.0H327V99.0H359V99.0H391V99.0H423V99.0H455V99.0H487V99.0H519V99.0H551V99.0H583V99.0H615V99.0H647V99.0H679V99.0H711V99.0H743V99.0H775V99.0H807V99.0H839V99.0H871V99.0" fill="none" stroke="#175D96" stroke-width="3" stroke-dasharray="9 5" stroke-linejoin="round"/>
+<path d="M104 68h23" fill="none" stroke="#175D96" stroke-width="2" />
+<text x="135" y="74" fill="#175D96" font-weight="600" font-size="16" text-anchor="start">Running</text>
+<path d="M243 68h23" fill="none" stroke="#096C60" stroke-width="2" />
+<text x="274" y="74" fill="#096C60" font-weight="600" font-size="16" text-anchor="start">Ready</text>
+<text x="583" y="148" fill="#175D96" font-weight="700" font-size="18" text-anchor="middle">Running 3개</text>
+<text x="583" y="175" fill="#096C60" font-weight="700" font-size="18" text-anchor="middle">Ready 0개</text>
+<g transform="translate(26 267) scale(1.3333333333333333)">
+<rect opacity="0.1" width="24" height="24" rx="4" fill="#FF671D"/>
+<path d="M7.79351 20.7624L7.58427 19.3486L6.13092 19.5466L6.36278 20.9999L7.79351 20.7624Z" fill="#FF671D"/>
+<path d="M19.092 16.7357L18.8601 15.2993L12.5434 16.272L12.7527 17.7027L19.092 16.7357Z" fill="#FF671D"/>
+<path d="M10.5077 18.0543L11.9384 17.8394L11.7292 16.4087L10.2758 16.6406L10.5077 18.0543Z" fill="#FF671D"/>
+<path d="M10.0611 20.4176L9.82923 18.9812L8.3985 19.2131L8.60774 20.6494L10.0611 20.4176Z" fill="#FF671D"/>
+<path d="M5.79694 17.3185L6.01183 18.7493L7.44821 18.54L7.23332 17.0867L5.79694 17.3185Z" fill="#FF671D"/>
+<path d="M12.8704 18.5174L13.1022 19.9708L19.4359 18.9811L19.204 17.5674L12.8704 18.5174Z" fill="#FF671D"/>
+<path d="M10.8581 20.2993L12.2888 20.0901L12.057 18.6367L10.6432 18.8686L10.8581 20.2993Z" fill="#FF671D"/>
+<path d="M8.04694 16.9678L8.27879 18.4212L9.69256 18.1893L9.47767 16.7529L8.04694 16.9678Z" fill="#FF671D"/>
+<path d="M6.28279 16.4258L4.51841 4.91772L3.90201 5.03648L5.68335 16.5049L6.28279 16.4258Z" fill="#FF671D"/>
+<path d="M7.11461 16.2723L5.22017 3.94995L4.59811 4.06305L6.51518 16.3854L7.11461 16.2723Z" fill="#FF671D"/>
+<path d="M8.54996 16.0745L6.53676 3L5.9147 3.09613L7.91094 16.1537L8.54996 16.0745Z" fill="#FF671D"/>
+<path d="M9.36492 15.9388L7.52137 4.0293L6.92194 4.12543L8.76548 16.0406L9.36492 15.9388Z" fill="#FF671D"/>
+<path d="M10.7777 15.7292L9.14909 5.13159L8.54965 5.22773L10.1557 15.8253L10.7777 15.7292Z" fill="#FF671D"/>
+<path d="M11.6107 15.5935L9.90849 4.60571L9.30905 4.70185L11.0112 15.667L11.6107 15.5935Z" fill="#FF671D"/>
+</g>
+<text x="69" y="290" fill="#172e46" font-weight="700" font-size="20" text-anchor="start">게이트웨이의 HTTP 503 응답</text>
+<text x="880" y="290" fill="#4B6075" font-weight="500" font-size="16" text-anchor="end">15초 구간별 로그 수</text>
+<path d="M103 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="103" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:54</text>
+<path d="M231 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="231" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:55</text>
+<path d="M359 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="359" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:56</text>
+<path d="M487 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="487" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:57</text>
+<path d="M615 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="615" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:58</text>
+<path d="M743 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="743" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">16:59</text>
+<path d="M871 331v146" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="871" y="502" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">17:00</text>
+<path d="M103 477H871" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="87" y="482" fill="#4B6075" font-weight="500" font-size="15" text-anchor="end">0</text>
+<path d="M103 404.0H871" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="87" y="409.0" fill="#4B6075" font-weight="500" font-size="15" text-anchor="end">160</text>
+<path d="M103 331H871" fill="none" stroke="#dce5ed" stroke-width="2" />
+<text x="87" y="336" fill="#4B6075" font-weight="500" font-size="15" text-anchor="end">320</text>
+<rect x="267" y="476" width="24" height="1" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="363" y="471.06875" width="24" height="5.93125" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="395" y="458.75" width="24" height="18.25" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="427" y="335.10625" width="24" height="141.89375" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="459" y="386.6625" width="24" height="90.3375" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="491" y="419.96875" width="24" height="57.03125" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="523" y="438.21875" width="24" height="38.78125" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="555" y="398.06875" width="24" height="78.93125" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="587" y="453.275" width="24" height="23.725" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="619" y="458.75" width="24" height="18.25" rx="2" fill="#bf451e" stroke="none"/>
+<rect x="651" y="476" width="24" height="1" rx="2" fill="#bf451e" stroke="none"/>
+<text x="439" y="323" fill="#bf451e" font-weight="600" font-size="16" text-anchor="middle">311건</text>
+<text x="460" y="539" fill="#4B6075" font-weight="500" font-size="15" text-anchor="middle">두 그래프 모두 15초 간격으로 조회했습니다. 막대는 직전 15초 동안 쌓인 로그 수입니다.</text>
+</svg>
